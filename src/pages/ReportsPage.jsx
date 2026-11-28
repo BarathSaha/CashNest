@@ -92,7 +92,7 @@ export default function ReportsPage() {
 
   function handleExport() {
     if (!report) return
-    downloadCsv(exportReportCsv(report), `ledgerlens-${period}-report.csv`)
+    downloadCsv(exportReportCsv(report), `cash-nest-${period}-report.csv`)
   }
 
   return (

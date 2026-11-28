@@ -44,7 +44,7 @@ export function ResetData({ onReset = () => window.location.reload() }) {
         open={open}
         onClose={() => setOpen(false)}
         title="Reset all demo data?"
-        description="This removes every LedgerLens change saved in this browser and cannot be undone."
+        description="This removes every cash-nest change saved in this browser and cannot be undone."
         footer={
           <>
             <Button variant="secondary" onClick={() => setOpen(false)}>

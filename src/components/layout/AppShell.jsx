@@ -9,7 +9,7 @@ export function AppShell() {
   const { pathname } = useLocation()
 
   useEffect(() => {
-    document.title = `${getPageTitle(pathname)} \u00b7 LedgerLens`
+    document.title = `${getPageTitle(pathname)} \u00b7 cash-nest`
   }, [pathname])
 
   return (

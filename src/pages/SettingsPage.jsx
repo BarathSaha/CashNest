@@ -35,7 +35,7 @@ export default function SettingsPage() {
     <>
       <PageHeader
         title="Settings"
-        description="Control how LedgerLens looks and where its demo data lives."
+        description="Control how cash-nest looks and where its demo data lives."
       />
 
       <Tabs tabs={tabs} defaultValue="appearance" label="Settings sections" className="max-w-3xl" />

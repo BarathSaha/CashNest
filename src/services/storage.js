@@ -1,4 +1,5 @@
-  const STORAGE_PREFIX = 'ledgerlens:'
+// Preserve the original storage namespace so the brand change does not orphan saved browser data.
+const STORAGE_PREFIX = 'ledgerlens:'
 const TRANSACTION_CATEGORY_KEY = 'transactions:category-overrides'
 
 function resolveKey(key) {
@@ -108,16 +109,16 @@ export function writeInvoices(invoices) {
 function isImportedTransaction(transaction) {
   return Boolean(
     transaction &&
-      typeof transaction.id === 'string' &&
-      /^\d{4}-\d{2}-\d{2}$/.test(transaction.date) &&
-      typeof transaction.payee === 'string' &&
-      typeof transaction.description === 'string' &&
-      typeof transaction.categoryId === 'string' &&
-      ['income', 'expense'].includes(transaction.type) &&
-      Number.isInteger(transaction.amountMinor) &&
-      transaction.amountMinor >= 0 &&
-      typeof transaction.currency === 'string' &&
-      typeof transaction.account === 'string',
+    typeof transaction.id === 'string' &&
+    /^\d{4}-\d{2}-\d{2}$/.test(transaction.date) &&
+    typeof transaction.payee === 'string' &&
+    typeof transaction.description === 'string' &&
+    typeof transaction.categoryId === 'string' &&
+    ['income', 'expense'].includes(transaction.type) &&
+    Number.isInteger(transaction.amountMinor) &&
+    transaction.amountMinor >= 0 &&
+    typeof transaction.currency === 'string' &&
+    typeof transaction.account === 'string',
   )
 }
 
@@ -135,14 +136,14 @@ export function writeImportedTransactions(transactions) {
 function isBudgetRecord(budget) {
   return Boolean(
     budget &&
-      typeof budget.id === 'string' &&
-      typeof budget.categoryId === 'string' &&
-      Number.isInteger(budget.amountMinor) &&
-      budget.amountMinor > 0 &&
-      budget.period === 'monthly' &&
-      Number.isFinite(budget.alertThreshold) &&
-      budget.alertThreshold > 0 &&
-      budget.alertThreshold <= 100,
+    typeof budget.id === 'string' &&
+    typeof budget.categoryId === 'string' &&
+    Number.isInteger(budget.amountMinor) &&
+    budget.amountMinor > 0 &&
+    budget.period === 'monthly' &&
+    Number.isFinite(budget.alertThreshold) &&
+    budget.alertThreshold > 0 &&
+    budget.alertThreshold <= 100,
   )
 }
 

@@ -1,8 +1,8 @@
-# AGENTS.md: LedgerLens
+# AGENTS.md: cash-nest
 
 ## 1. Project Purpose
 
-LedgerLens is a frontend-only finance workspace for tracking income, expenses, invoices, and budgets, with clear reporting and analytics.
+cash-nest is a frontend-only finance workspace for tracking income, expenses, invoices, and budgets, with clear reporting and analytics.
 
 **Problem it solves:** Freelancers and small businesses cannot easily see where money goes, which invoices are overdue, or whether they are within budget.
 
@@ -40,7 +40,7 @@ node scripts/generate-mock-data.js   # builds 5,000+ transactions
 ## 6. Folder Structure
 
 ```
-LedgerLens/
+cash-nest/
 ├── public/
 │   └── favicon.svg
 ├── scripts/

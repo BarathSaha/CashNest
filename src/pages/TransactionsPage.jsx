@@ -192,7 +192,7 @@ function TransactionsPageContent() {
   function handleExport() {
     downloadCsv(
       exportTransactionsCsv(sorted, categoryById),
-      `ledgerlens-transactions-${new Date().toISOString().slice(0, 10)}.csv`,
+      `cash-nest-transactions-${new Date().toISOString().slice(0, 10)}.csv`,
     )
   }
 

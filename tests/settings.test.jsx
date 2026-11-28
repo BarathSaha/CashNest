@@ -104,7 +104,7 @@ describe('settings controls', () => {
     expect(onClose).toHaveBeenCalledOnce()
   })
 
-  it('requires confirmation and clears only LedgerLens storage before reloading', async () => {
+  it('requires confirmation and clears only cash-nest storage before reloading', async () => {
     const user = userEvent.setup()
     const onReset = vi.fn()
     window.localStorage.setItem('ledgerlens:currency', '"EUR"')

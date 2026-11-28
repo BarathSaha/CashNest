@@ -1,14 +1,14 @@
-# LedgerLens
+# cash-nest
 
-LedgerLens is a frontend-only finance workspace for freelancers and small businesses. Track
+cash-nest is a frontend-only finance workspace for freelancers and small businesses. Track
 transactions, invoices, and monthly budgets, and review cash flow with local reports. All data stays
 in the browser; this demo has no backend, account system, or paid API dependency.
 
 ## Screenshots
 
-| Overview · desktop                                                             | Overview · mobile                                                            |
-| ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
-| ![LedgerLens overview at desktop width](docs/screenshots/overview-desktop.png) | ![LedgerLens overview at mobile width](docs/screenshots/overview-mobile.png) |
+| Overview · desktop                                                            | Overview · mobile                                                           |
+| ----------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| ![cash-nest overview at desktop width](docs/screenshots/overview-desktop.png) | ![cash-nest overview at mobile width](docs/screenshots/overview-mobile.png) |
 
 ## Run locally
 

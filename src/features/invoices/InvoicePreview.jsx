@@ -11,7 +11,7 @@ export function InvoicePreview({ invoice, totals }) {
     >
       <header className="flex flex-col justify-between gap-6 border-b-2 border-ink pb-6 sm:flex-row sm:items-start">
         <div>
-          <p className="font-display text-xl font-bold tracking-tight text-primary">LedgerLens</p>
+          <p className="font-display text-xl font-bold tracking-tight text-primary">cash-nest</p>
           <p className="mt-1 text-xs text-ink-muted">Freelance finance workspace</p>
         </div>
         <div className="sm:text-right">

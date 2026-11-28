@@ -5,7 +5,7 @@ export function Brand() {
     <Link
       to="/overview"
       className="inline-flex min-h-11 items-center gap-2.5 rounded-[3px]"
-      aria-label="LedgerLens overview"
+      aria-label="cash-nest overview"
     >
       <span
         aria-hidden="true"
@@ -23,7 +23,7 @@ export function Brand() {
       </span>
       <span className="flex flex-col leading-none">
         <span className="font-display text-[15px] font-semibold tracking-tight text-ink">
-          LedgerLens
+          cash-nest
         </span>
         <span className="mt-1 text-[11px] leading-none text-ink-faint">Finance workspace</span>
       </span>

@@ -33,7 +33,7 @@ export function ThemePreference() {
     <div>
       <h3 className="text-sm font-medium text-ink">Theme</h3>
       <p className="mt-1 text-xs leading-5 text-ink-muted">
-        Pick a theme, or let LedgerLens follow your device setting.
+        Pick a theme, or let cash-nest follow your device setting.
       </p>
       <div
         role="group"

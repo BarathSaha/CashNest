@@ -2,11 +2,26 @@ import { useState } from 'react'
 import { render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
+import { MemoryRouter } from 'react-router-dom'
 import { Button } from '../src/components/ui/Button'
 import { Input } from '../src/components/ui/Input'
 import { Modal } from '../src/components/ui/Modal'
 import { Select } from '../src/components/ui/Select'
 import { Tabs } from '../src/components/ui/Tabs'
+import { Brand } from '../src/components/layout/Brand'
+
+describe('Brand', () => {
+  it('uses the cash-nest name for its visible and accessible branding', () => {
+    render(
+      <MemoryRouter>
+        <Brand />
+      </MemoryRouter>,
+    )
+
+    expect(screen.getByRole('link', { name: 'cash-nest overview' })).toBeInTheDocument()
+    expect(screen.getByText('cash-nest')).toBeInTheDocument()
+  })
+})
 
 describe('Button', () => {
   it('exposes a busy, disabled state while loading', () => {
