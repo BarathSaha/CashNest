@@ -1,0 +1,110 @@
+[
+  {
+    "id": "client-work",
+    "name": "Client Work",
+    "type": "income",
+    "color": "#1D6A45"
+  },
+  {
+    "id": "consulting",
+    "name": "Consulting",
+    "type": "income",
+    "color": "#2F7D5B"
+  },
+  {
+    "id": "product-sales",
+    "name": "Product Sales",
+    "type": "income",
+    "color": "#3C8D6A"
+  },
+  {
+    "id": "royalties",
+    "name": "Royalties",
+    "type": "income",
+    "color": "#4A9C78"
+  },
+  {
+    "id": "other-income",
+    "name": "Other Income",
+    "type": "income",
+    "color": "#5AAB86"
+  },
+  {
+    "id": "software",
+    "name": "Software",
+    "type": "expense",
+    "color": "#1C4B66"
+  },
+  {
+    "id": "office",
+    "name": "Office",
+    "type": "expense",
+    "color": "#285C77"
+  },
+  {
+    "id": "travel",
+    "name": "Travel",
+    "type": "expense",
+    "color": "#346D88"
+  },
+  {
+    "id": "meals",
+    "name": "Meals",
+    "type": "expense",
+    "color": "#407E99"
+  },
+  {
+    "id": "marketing",
+    "name": "Marketing",
+    "type": "expense",
+    "color": "#4C8FAA"
+  },
+  {
+    "id": "contractors",
+    "name": "Contractors",
+    "type": "expense",
+    "color": "#58A0BB"
+  },
+  {
+    "id": "equipment",
+    "name": "Equipment",
+    "type": "expense",
+    "color": "#64B1CC"
+  },
+  {
+    "id": "utilities",
+    "name": "Utilities",
+    "type": "expense",
+    "color": "#7C5306"
+  },
+  {
+    "id": "insurance",
+    "name": "Insurance",
+    "type": "expense",
+    "color": "#8F6412"
+  },
+  {
+    "id": "education",
+    "name": "Education",
+    "type": "expense",
+    "color": "#A2751E"
+  },
+  {
+    "id": "bank-fees",
+    "name": "Bank Fees",
+    "type": "expense",
+    "color": "#B5862A"
+  },
+  {
+    "id": "subscriptions",
+    "name": "Subscriptions",
+    "type": "expense",
+    "color": "#C89736"
+  },
+  {
+    "id": "rent",
+    "name": "Rent",
+    "type": "expense",
+    "color": "#A6382C"
+  }
+]

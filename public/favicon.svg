@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="LedgerLens">
+  <rect width="32" height="32" rx="3" fill="#fbfcfd" stroke="#93a5b1" />
+  <path d="M7 10h18M7 16h18M7 22h11" stroke="#1c4b66" stroke-width="1.5" stroke-linecap="square" />
+  <rect x="21" y="20" width="4" height="5" fill="#1d6a45" />
+</svg>

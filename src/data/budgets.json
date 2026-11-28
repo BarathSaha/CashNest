@@ -1,0 +1,93 @@
+[
+  {
+    "id": "bud-01",
+    "categoryId": "software",
+    "amountMinor": 45000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-02",
+    "categoryId": "office",
+    "amountMinor": 60000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-03",
+    "categoryId": "travel",
+    "amountMinor": 120000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-04",
+    "categoryId": "meals",
+    "amountMinor": 45000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-05",
+    "categoryId": "marketing",
+    "amountMinor": 150000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-06",
+    "categoryId": "contractors",
+    "amountMinor": 250000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-07",
+    "categoryId": "equipment",
+    "amountMinor": 100000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-08",
+    "categoryId": "utilities",
+    "amountMinor": 35000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-09",
+    "categoryId": "insurance",
+    "amountMinor": 60000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-10",
+    "categoryId": "education",
+    "amountMinor": 75000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-11",
+    "categoryId": "bank-fees",
+    "amountMinor": 10000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-12",
+    "categoryId": "subscriptions",
+    "amountMinor": 30000,
+    "period": "monthly",
+    "alertThreshold": 80
+  },
+  {
+    "id": "bud-13",
+    "categoryId": "rent",
+    "amountMinor": 220000,
+    "period": "monthly",
+    "alertThreshold": 80
+  }
+]

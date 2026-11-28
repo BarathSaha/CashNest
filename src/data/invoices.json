@@ -1,0 +1,1700 @@
+[
+  {
+    "id": "inv-001",
+    "number": "INV-2026-001",
+    "client": {
+      "name": "Northwind Studio",
+      "email": "hello@northwind.studio"
+    },
+    "issueDate": "2026-05-03",
+    "dueDate": "2026-06-02",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-1-1",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-002",
+    "number": "INV-2026-002",
+    "client": {
+      "name": "Cedar & Co",
+      "email": "accounts@cedarandco.com"
+    },
+    "issueDate": "2026-05-31",
+    "dueDate": "2026-06-14",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-2-1",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-003",
+    "number": "INV-2026-003",
+    "client": {
+      "name": "Harbor Labs",
+      "email": "billing@harborlabs.io"
+    },
+    "issueDate": "2026-08-31",
+    "dueDate": "2026-09-14",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-3-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-3-2",
+        "description": "Campaign art direction",
+        "quantity": 1,
+        "unitPriceMinor": 285000
+      },
+      {
+        "id": "line-3-3",
+        "description": "Campaign art direction",
+        "quantity": 1,
+        "unitPriceMinor": 285000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-004",
+    "number": "INV-2026-004",
+    "client": {
+      "name": "Brightline Media",
+      "email": "finance@brightline.media"
+    },
+    "issueDate": "2026-04-06",
+    "dueDate": "2026-05-06",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-4-1",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-005",
+    "number": "INV-2026-005",
+    "client": {
+      "name": "Fieldwork Design",
+      "email": "studio@fieldwork.design"
+    },
+    "issueDate": "2026-03-25",
+    "dueDate": "2026-04-08",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-5-1",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      },
+      {
+        "id": "line-5-2",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-5-3",
+        "description": "Campaign art direction",
+        "quantity": 1,
+        "unitPriceMinor": 285000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-006",
+    "number": "INV-2026-006",
+    "client": {
+      "name": "Juniper Works",
+      "email": "hello@juniperworks.co"
+    },
+    "issueDate": "2026-02-04",
+    "dueDate": "2026-02-18",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-6-1",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-007",
+    "number": "INV-2026-007",
+    "client": {
+      "name": "Atlas Supply",
+      "email": "ap@atlassupply.com"
+    },
+    "issueDate": "2026-06-01",
+    "dueDate": "2026-07-01",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-7-1",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      },
+      {
+        "id": "line-7-2",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-008",
+    "number": "INV-2026-008",
+    "client": {
+      "name": "Marrow Creative",
+      "email": "invoices@marrowcreative.com"
+    },
+    "issueDate": "2026-06-01",
+    "dueDate": "2026-06-15",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-8-1",
+        "description": "Monthly design retainer",
+        "quantity": 1,
+        "unitPriceMinor": 320000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-009",
+    "number": "INV-2026-009",
+    "client": {
+      "name": "Northwind Studio",
+      "email": "hello@northwind.studio"
+    },
+    "issueDate": "2026-06-17",
+    "dueDate": "2026-07-01",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-9-1",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-9-2",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-010",
+    "number": "INV-2026-010",
+    "client": {
+      "name": "Cedar & Co",
+      "email": "accounts@cedarandco.com"
+    },
+    "issueDate": "2026-02-25",
+    "dueDate": "2026-03-27",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-10-1",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-011",
+    "number": "INV-2026-011",
+    "client": {
+      "name": "Harbor Labs",
+      "email": "billing@harborlabs.io"
+    },
+    "issueDate": "2026-03-18",
+    "dueDate": "2026-04-01",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-11-1",
+        "description": "Product design sprint",
+        "quantity": 2,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-11-2",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-11-3",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-012",
+    "number": "INV-2026-012",
+    "client": {
+      "name": "Brightline Media",
+      "email": "finance@brightline.media"
+    },
+    "issueDate": "2026-09-08",
+    "dueDate": "2026-09-22",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-12-1",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-12-2",
+        "description": "Monthly design retainer",
+        "quantity": 1,
+        "unitPriceMinor": 320000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 13103,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-013",
+    "number": "INV-2026-013",
+    "client": {
+      "name": "Fieldwork Design",
+      "email": "studio@fieldwork.design"
+    },
+    "issueDate": "2026-02-16",
+    "dueDate": "2026-03-18",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-13-1",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-014",
+    "number": "INV-2026-014",
+    "client": {
+      "name": "Juniper Works",
+      "email": "hello@juniperworks.co"
+    },
+    "issueDate": "2026-01-02",
+    "dueDate": "2026-01-16",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-14-1",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-14-2",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-015",
+    "number": "INV-2026-015",
+    "client": {
+      "name": "Atlas Supply",
+      "email": "ap@atlassupply.com"
+    },
+    "issueDate": "2026-02-21",
+    "dueDate": "2026-03-07",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-15-1",
+        "description": "Monthly design retainer",
+        "quantity": 1,
+        "unitPriceMinor": 320000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-016",
+    "number": "INV-2026-016",
+    "client": {
+      "name": "Marrow Creative",
+      "email": "invoices@marrowcreative.com"
+    },
+    "issueDate": "2026-03-12",
+    "dueDate": "2026-04-11",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-16-1",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-017",
+    "number": "INV-2026-017",
+    "client": {
+      "name": "Northwind Studio",
+      "email": "hello@northwind.studio"
+    },
+    "issueDate": "2026-07-01",
+    "dueDate": "2026-07-15",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-17-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 3327,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-018",
+    "number": "INV-2026-018",
+    "client": {
+      "name": "Cedar & Co",
+      "email": "accounts@cedarandco.com"
+    },
+    "issueDate": "2026-09-26",
+    "dueDate": "2026-10-10",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-18-1",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-019",
+    "number": "INV-2026-019",
+    "client": {
+      "name": "Harbor Labs",
+      "email": "billing@harborlabs.io"
+    },
+    "issueDate": "2026-09-15",
+    "dueDate": "2026-10-15",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-19-1",
+        "description": "Packaging concept",
+        "quantity": 2,
+        "unitPriceMinor": 145000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-020",
+    "number": "INV-2026-020",
+    "client": {
+      "name": "Brightline Media",
+      "email": "finance@brightline.media"
+    },
+    "issueDate": "2026-08-18",
+    "dueDate": "2026-09-01",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-20-1",
+        "description": "Packaging concept",
+        "quantity": 2,
+        "unitPriceMinor": 145000
+      },
+      {
+        "id": "line-20-2",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 9683,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-021",
+    "number": "INV-2026-021",
+    "client": {
+      "name": "Fieldwork Design",
+      "email": "studio@fieldwork.design"
+    },
+    "issueDate": "2026-06-19",
+    "dueDate": "2026-07-03",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-21-1",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      },
+      {
+        "id": "line-21-2",
+        "description": "Product design sprint",
+        "quantity": 2,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-21-3",
+        "description": "Monthly design retainer",
+        "quantity": 1,
+        "unitPriceMinor": 320000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-022",
+    "number": "INV-2026-022",
+    "client": {
+      "name": "Juniper Works",
+      "email": "hello@juniperworks.co"
+    },
+    "issueDate": "2026-06-13",
+    "dueDate": "2026-07-13",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-22-1",
+        "description": "Packaging concept",
+        "quantity": 2,
+        "unitPriceMinor": 145000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 10892,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-023",
+    "number": "INV-2026-023",
+    "client": {
+      "name": "Atlas Supply",
+      "email": "ap@atlassupply.com"
+    },
+    "issueDate": "2026-01-09",
+    "dueDate": "2026-01-23",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-23-1",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-024",
+    "number": "INV-2026-024",
+    "client": {
+      "name": "Marrow Creative",
+      "email": "invoices@marrowcreative.com"
+    },
+    "issueDate": "2026-02-21",
+    "dueDate": "2026-03-07",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-24-1",
+        "description": "Product design sprint",
+        "quantity": 2,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-24-2",
+        "description": "Campaign art direction",
+        "quantity": 1,
+        "unitPriceMinor": 285000
+      },
+      {
+        "id": "line-24-3",
+        "description": "Packaging concept",
+        "quantity": 2,
+        "unitPriceMinor": 145000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-025",
+    "number": "INV-2026-025",
+    "client": {
+      "name": "Northwind Studio",
+      "email": "hello@northwind.studio"
+    },
+    "issueDate": "2026-06-22",
+    "dueDate": "2026-07-22",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-25-1",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      },
+      {
+        "id": "line-25-2",
+        "description": "Product design sprint",
+        "quantity": 2,
+        "unitPriceMinor": 240000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 13047,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-026",
+    "number": "INV-2026-026",
+    "client": {
+      "name": "Cedar & Co",
+      "email": "accounts@cedarandco.com"
+    },
+    "issueDate": "2026-06-23",
+    "dueDate": "2026-07-07",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-26-1",
+        "description": "Packaging concept",
+        "quantity": 2,
+        "unitPriceMinor": 145000
+      },
+      {
+        "id": "line-26-2",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-027",
+    "number": "INV-2026-027",
+    "client": {
+      "name": "Harbor Labs",
+      "email": "billing@harborlabs.io"
+    },
+    "issueDate": "2026-05-10",
+    "dueDate": "2026-05-24",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-27-1",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      },
+      {
+        "id": "line-27-2",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-27-3",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-028",
+    "number": "INV-2026-028",
+    "client": {
+      "name": "Brightline Media",
+      "email": "finance@brightline.media"
+    },
+    "issueDate": "2026-06-07",
+    "dueDate": "2026-07-07",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-28-1",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 11645,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-029",
+    "number": "INV-2026-029",
+    "client": {
+      "name": "Fieldwork Design",
+      "email": "studio@fieldwork.design"
+    },
+    "issueDate": "2026-01-15",
+    "dueDate": "2026-01-29",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-29-1",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      },
+      {
+        "id": "line-29-2",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-030",
+    "number": "INV-2026-030",
+    "client": {
+      "name": "Juniper Works",
+      "email": "hello@juniperworks.co"
+    },
+    "issueDate": "2026-01-31",
+    "dueDate": "2026-02-14",
+    "status": "paid",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-30-1",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-031",
+    "number": "INV-2026-031",
+    "client": {
+      "name": "Atlas Supply",
+      "email": "ap@atlassupply.com"
+    },
+    "issueDate": "2026-11-21",
+    "dueDate": "2026-12-21",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-31-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-31-2",
+        "description": "Monthly design retainer",
+        "quantity": 1,
+        "unitPriceMinor": 320000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-032",
+    "number": "INV-2026-032",
+    "client": {
+      "name": "Marrow Creative",
+      "email": "invoices@marrowcreative.com"
+    },
+    "issueDate": "2026-11-27",
+    "dueDate": "2026-12-11",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-32-1",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      },
+      {
+        "id": "line-32-2",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-32-3",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 8053,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-033",
+    "number": "INV-2026-033",
+    "client": {
+      "name": "Northwind Studio",
+      "email": "hello@northwind.studio"
+    },
+    "issueDate": "2026-11-21",
+    "dueDate": "2026-12-05",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-33-1",
+        "description": "Campaign art direction",
+        "quantity": 1,
+        "unitPriceMinor": 285000
+      },
+      {
+        "id": "line-33-2",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-034",
+    "number": "INV-2026-034",
+    "client": {
+      "name": "Cedar & Co",
+      "email": "accounts@cedarandco.com"
+    },
+    "issueDate": "2026-11-20",
+    "dueDate": "2026-12-20",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-34-1",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-035",
+    "number": "INV-2026-035",
+    "client": {
+      "name": "Harbor Labs",
+      "email": "billing@harborlabs.io"
+    },
+    "issueDate": "2026-11-21",
+    "dueDate": "2026-12-05",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-35-1",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      },
+      {
+        "id": "line-35-2",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      },
+      {
+        "id": "line-35-3",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-036",
+    "number": "INV-2026-036",
+    "client": {
+      "name": "Brightline Media",
+      "email": "finance@brightline.media"
+    },
+    "issueDate": "2026-11-21",
+    "dueDate": "2026-12-05",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-36-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-36-2",
+        "description": "Product design sprint",
+        "quantity": 2,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-36-3",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-037",
+    "number": "INV-2026-037",
+    "client": {
+      "name": "Fieldwork Design",
+      "email": "studio@fieldwork.design"
+    },
+    "issueDate": "2026-11-24",
+    "dueDate": "2026-12-24",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-37-1",
+        "description": "Product design sprint",
+        "quantity": 2,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-37-2",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 2790,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-038",
+    "number": "INV-2026-038",
+    "client": {
+      "name": "Juniper Works",
+      "email": "hello@juniperworks.co"
+    },
+    "issueDate": "2026-11-22",
+    "dueDate": "2026-12-06",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-38-1",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      },
+      {
+        "id": "line-38-2",
+        "description": "Product design sprint",
+        "quantity": 2,
+        "unitPriceMinor": 240000
+      },
+      {
+        "id": "line-38-3",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-039",
+    "number": "INV-2026-039",
+    "client": {
+      "name": "Atlas Supply",
+      "email": "ap@atlassupply.com"
+    },
+    "issueDate": "2026-11-22",
+    "dueDate": "2026-12-06",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-39-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-39-2",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-040",
+    "number": "INV-2026-040",
+    "client": {
+      "name": "Marrow Creative",
+      "email": "invoices@marrowcreative.com"
+    },
+    "issueDate": "2026-11-19",
+    "dueDate": "2026-12-19",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-40-1",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-041",
+    "number": "INV-2026-041",
+    "client": {
+      "name": "Northwind Studio",
+      "email": "hello@northwind.studio"
+    },
+    "issueDate": "2026-11-20",
+    "dueDate": "2026-12-04",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-41-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-41-2",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      },
+      {
+        "id": "line-41-3",
+        "description": "Monthly design retainer",
+        "quantity": 1,
+        "unitPriceMinor": 320000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-042",
+    "number": "INV-2026-042",
+    "client": {
+      "name": "Cedar & Co",
+      "email": "accounts@cedarandco.com"
+    },
+    "issueDate": "2026-11-25",
+    "dueDate": "2026-12-09",
+    "status": "pending",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-42-1",
+        "description": "Monthly design retainer",
+        "quantity": 1,
+        "unitPriceMinor": 320000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-043",
+    "number": "INV-2026-043",
+    "client": {
+      "name": "Harbor Labs",
+      "email": "billing@harborlabs.io"
+    },
+    "issueDate": "2026-09-11",
+    "dueDate": "2026-10-11",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-43-1",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      },
+      {
+        "id": "line-43-2",
+        "description": "Monthly design retainer",
+        "quantity": 1,
+        "unitPriceMinor": 320000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-044",
+    "number": "INV-2026-044",
+    "client": {
+      "name": "Brightline Media",
+      "email": "finance@brightline.media"
+    },
+    "issueDate": "2026-09-22",
+    "dueDate": "2026-10-06",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-44-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-045",
+    "number": "INV-2026-045",
+    "client": {
+      "name": "Fieldwork Design",
+      "email": "studio@fieldwork.design"
+    },
+    "issueDate": "2026-09-08",
+    "dueDate": "2026-09-22",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-45-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-45-2",
+        "description": "Packaging concept",
+        "quantity": 2,
+        "unitPriceMinor": 145000
+      },
+      {
+        "id": "line-45-3",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-046",
+    "number": "INV-2026-046",
+    "client": {
+      "name": "Juniper Works",
+      "email": "hello@juniperworks.co"
+    },
+    "issueDate": "2026-10-10",
+    "dueDate": "2026-11-09",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-46-1",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-047",
+    "number": "INV-2026-047",
+    "client": {
+      "name": "Atlas Supply",
+      "email": "ap@atlassupply.com"
+    },
+    "issueDate": "2026-10-08",
+    "dueDate": "2026-10-22",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-47-1",
+        "description": "Monthly design retainer",
+        "quantity": 1,
+        "unitPriceMinor": 320000
+      },
+      {
+        "id": "line-47-2",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      },
+      {
+        "id": "line-47-3",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 14391,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-048",
+    "number": "INV-2026-048",
+    "client": {
+      "name": "Marrow Creative",
+      "email": "invoices@marrowcreative.com"
+    },
+    "issueDate": "2026-08-31",
+    "dueDate": "2026-09-14",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-48-1",
+        "description": "Packaging concept",
+        "quantity": 2,
+        "unitPriceMinor": 145000
+      },
+      {
+        "id": "line-48-2",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 11930,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-049",
+    "number": "INV-2026-049",
+    "client": {
+      "name": "Northwind Studio",
+      "email": "hello@northwind.studio"
+    },
+    "issueDate": "2026-10-07",
+    "dueDate": "2026-11-06",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-49-1",
+        "description": "Landing page design",
+        "quantity": 1,
+        "unitPriceMinor": 165000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 10132,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-050",
+    "number": "INV-2026-050",
+    "client": {
+      "name": "Cedar & Co",
+      "email": "accounts@cedarandco.com"
+    },
+    "issueDate": "2026-08-24",
+    "dueDate": "2026-09-07",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-50-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-051",
+    "number": "INV-2026-051",
+    "client": {
+      "name": "Harbor Labs",
+      "email": "billing@harborlabs.io"
+    },
+    "issueDate": "2026-09-09",
+    "dueDate": "2026-09-23",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-51-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-51-2",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 9920,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-052",
+    "number": "INV-2026-052",
+    "client": {
+      "name": "Brightline Media",
+      "email": "finance@brightline.media"
+    },
+    "issueDate": "2026-08-18",
+    "dueDate": "2026-09-17",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-52-1",
+        "description": "Product design sprint",
+        "quantity": 2,
+        "unitPriceMinor": 240000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 2261,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-053",
+    "number": "INV-2026-053",
+    "client": {
+      "name": "Fieldwork Design",
+      "email": "studio@fieldwork.design"
+    },
+    "issueDate": "2026-09-25",
+    "dueDate": "2026-10-09",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-53-1",
+        "description": "Packaging concept",
+        "quantity": 2,
+        "unitPriceMinor": 145000
+      },
+      {
+        "id": "line-53-2",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      },
+      {
+        "id": "line-53-3",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-054",
+    "number": "INV-2026-054",
+    "client": {
+      "name": "Juniper Works",
+      "email": "hello@juniperworks.co"
+    },
+    "issueDate": "2026-10-14",
+    "dueDate": "2026-10-28",
+    "status": "overdue",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-54-1",
+        "description": "Campaign art direction",
+        "quantity": 1,
+        "unitPriceMinor": 285000
+      },
+      {
+        "id": "line-54-2",
+        "description": "Packaging concept",
+        "quantity": 2,
+        "unitPriceMinor": 145000
+      },
+      {
+        "id": "line-54-3",
+        "description": "Campaign art direction",
+        "quantity": 1,
+        "unitPriceMinor": 285000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-055",
+    "number": "INV-2026-055",
+    "client": {
+      "name": "Atlas Supply",
+      "email": "ap@atlassupply.com"
+    },
+    "issueDate": "2026-11-26",
+    "dueDate": "2026-12-26",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-55-1",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-056",
+    "number": "INV-2026-056",
+    "client": {
+      "name": "Marrow Creative",
+      "email": "invoices@marrowcreative.com"
+    },
+    "issueDate": "2026-11-27",
+    "dueDate": "2026-12-11",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-56-1",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      },
+      {
+        "id": "line-56-2",
+        "description": "Monthly design retainer",
+        "quantity": 1,
+        "unitPriceMinor": 320000
+      },
+      {
+        "id": "line-56-3",
+        "description": "Website design and build",
+        "quantity": 1,
+        "unitPriceMinor": 720000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-057",
+    "number": "INV-2026-057",
+    "client": {
+      "name": "Northwind Studio",
+      "email": "hello@northwind.studio"
+    },
+    "issueDate": "2026-11-22",
+    "dueDate": "2026-12-06",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-57-1",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      },
+      {
+        "id": "line-57-2",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      },
+      {
+        "id": "line-57-3",
+        "description": "Motion design package",
+        "quantity": 1,
+        "unitPriceMinor": 240000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-058",
+    "number": "INV-2026-058",
+    "client": {
+      "name": "Cedar & Co",
+      "email": "accounts@cedarandco.com"
+    },
+    "issueDate": "2026-11-25",
+    "dueDate": "2026-12-25",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-58-1",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      },
+      {
+        "id": "line-58-2",
+        "description": "Research and synthesis",
+        "quantity": 1,
+        "unitPriceMinor": 195000
+      }
+    ],
+    "taxRatePercent": 8.5,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-059",
+    "number": "INV-2026-059",
+    "client": {
+      "name": "Harbor Labs",
+      "email": "billing@harborlabs.io"
+    },
+    "issueDate": "2026-11-21",
+    "dueDate": "2026-12-05",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-59-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-59-2",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-59-3",
+        "description": "Design system audit",
+        "quantity": 1,
+        "unitPriceMinor": 210000
+      }
+    ],
+    "taxRatePercent": 10,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  },
+  {
+    "id": "inv-060",
+    "number": "INV-2026-060",
+    "client": {
+      "name": "Brightline Media",
+      "email": "finance@brightline.media"
+    },
+    "issueDate": "2026-11-27",
+    "dueDate": "2026-12-11",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "id": "line-60-1",
+        "description": "Brand identity system",
+        "quantity": 1,
+        "unitPriceMinor": 480000
+      },
+      {
+        "id": "line-60-2",
+        "description": "Campaign art direction",
+        "quantity": 1,
+        "unitPriceMinor": 285000
+      }
+    ],
+    "taxRatePercent": 0,
+    "discountMinor": 0,
+    "notes": "Thank you for your business."
+  }
+]

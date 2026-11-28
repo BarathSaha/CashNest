@@ -1,0 +1,294 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ll-bg: #eef2f4;
+  --ll-sheet: #fbfcfd;
+  --ll-surface: #ffffff;
+  --ll-surface-2: #e5ebef;
+  --ll-ink: #14212b;
+  --ll-ink-muted: #4b5b67;
+  --ll-ink-faint: #6a7984;
+  --ll-rule: #cdd7dd;
+  --ll-rule-strong: #93a5b1;
+  --ll-primary: #1c4b66;
+  --ll-primary-hover: #153c52;
+  --ll-primary-ink: #f7fbfd;
+  --ll-positive: #1d6a45;
+  --ll-positive-soft: #dcece2;
+  --ll-negative: #a6382c;
+  --ll-negative-soft: #f4dcd7;
+  --ll-warning: #7c5306;
+  --ll-warning-soft: #f3e6c6;
+  --ll-greenbar: #e9f0e9;
+  --ll-focus: #0f5f9e;
+  --ll-backdrop: rgb(10 20 28 / 0.55);
+  --ll-shadow-lift: 0 24px 48px -28px rgb(20 33 43 / 0.5);
+  --ll-font-sans: 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ll-font-display: 'Bricolage Grotesque', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+.dark {
+  --ll-bg: #0d151c;
+  --ll-sheet: #131e27;
+  --ll-surface: #16222c;
+  --ll-surface-2: #1d2c37;
+  --ll-ink: #e8eef2;
+  --ll-ink-muted: #a9b6c0;
+  --ll-ink-faint: #81919c;
+  --ll-rule: #2b3b47;
+  --ll-rule-strong: #405563;
+  --ll-primary: #8cc3de;
+  --ll-primary-hover: #a6d2e8;
+  --ll-primary-ink: #0b151d;
+  --ll-positive: #6cc797;
+  --ll-positive-soft: #163023;
+  --ll-negative: #ee9a8c;
+  --ll-negative-soft: #341d19;
+  --ll-warning: #e6bd6d;
+  --ll-warning-soft: #322814;
+  --ll-greenbar: #14211a;
+  --ll-focus: #8cc3de;
+  --ll-backdrop: rgb(0 0 0 / 0.68);
+  --ll-shadow-lift: 0 28px 56px -30px rgb(0 0 0 / 0.8);
+}
+
+@theme inline {
+  --color-bg: var(--ll-bg);
+  --color-sheet: var(--ll-sheet);
+  --color-surface: var(--ll-surface);
+  --color-surface-2: var(--ll-surface-2);
+  --color-ink: var(--ll-ink);
+  --color-ink-muted: var(--ll-ink-muted);
+  --color-ink-faint: var(--ll-ink-faint);
+  --color-rule: var(--ll-rule);
+  --color-rule-strong: var(--ll-rule-strong);
+  --color-primary: var(--ll-primary);
+  --color-primary-hover: var(--ll-primary-hover);
+  --color-primary-ink: var(--ll-primary-ink);
+  --color-positive: var(--ll-positive);
+  --color-positive-soft: var(--ll-positive-soft);
+  --color-negative: var(--ll-negative);
+  --color-negative-soft: var(--ll-negative-soft);
+  --color-warning: var(--ll-warning);
+  --color-warning-soft: var(--ll-warning-soft);
+  --color-greenbar: var(--ll-greenbar);
+  --color-focus: var(--ll-focus);
+  --font-sans: var(--ll-font-sans);
+  --font-display: var(--ll-font-display);
+  --radius-panel: 3px;
+  --shadow-lift: var(--ll-shadow-lift);
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after,
+  ::backdrop {
+    border-color: var(--ll-rule);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scrollbar-color: var(--ll-rule-strong) transparent;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--ll-bg);
+    color: var(--ll-ink);
+    font-family: var(--ll-font-sans);
+    font-synthesis-weight: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--ll-font-display);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ll-focus);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: var(--ll-primary);
+    color: var(--ll-primary-ink);
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .nums {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum' 1;
+    letter-spacing: -0.01em;
+  }
+
+  .rule-double {
+    border-top: 1px solid var(--ll-rule-strong);
+    box-shadow: 0 3px 0 -2px var(--ll-rule-strong);
+  }
+
+  .nav-link {
+    position: relative;
+    display: flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.75rem;
+    border-radius: 2px;
+    padding: 0 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--ll-ink-muted);
+    transition:
+      background-color 0.15s ease,
+      color 0.15s ease;
+  }
+
+  .nav-link:hover {
+    background-color: var(--ll-surface-2);
+    color: var(--ll-ink);
+  }
+
+  .nav-link[aria-current='page'] {
+    background-color: var(--ll-greenbar);
+    color: var(--ll-ink);
+    box-shadow: inset 2px 0 0 0 var(--ll-primary);
+  }
+
+  .nav-icon {
+    flex-shrink: 0;
+    color: var(--ll-ink-faint);
+    transition: color 0.15s ease;
+  }
+
+  .nav-link:hover .nav-icon {
+    color: var(--ll-ink);
+  }
+
+  .nav-link[aria-current='page'] .nav-icon {
+    color: var(--ll-primary);
+  }
+
+  .mobile-nav-link {
+    display: flex;
+    min-height: 3.5rem;
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.125rem;
+    font-size: 0.6875rem;
+    font-weight: 500;
+    line-height: 1;
+    color: var(--ll-ink-muted);
+  }
+
+  .mobile-nav-link[aria-current='page'] {
+    color: var(--ll-primary);
+  }
+
+  .mobile-nav-indicator {
+    display: block;
+    width: 1.25rem;
+    height: 2px;
+    background-color: transparent;
+  }
+
+  .mobile-nav-link[aria-current='page'] .mobile-nav-indicator {
+    background-color: var(--ll-primary);
+  }
+
+  .skip-link {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 60;
+    transform: translateY(-150%);
+    border: 1px solid var(--ll-primary);
+    border-radius: 3px;
+    background-color: var(--ll-primary);
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--ll-primary-ink);
+    transition: transform 0.15s ease;
+  }
+
+  .skip-link:focus {
+    transform: translateY(0);
+  }
+}
+
+@keyframes ll-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ll-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-overlay {
+  animation: ll-fade-in 0.16s ease-out;
+}
+
+.modal-panel {
+  animation: ll-rise-in 0.2s ease-out;
+}
+
+[data-sonner-toaster] {
+  font-family: var(--ll-font-sans);
+  --normal-bg: var(--ll-sheet);
+  --normal-text: var(--ll-ink);
+  --normal-border: var(--ll-rule);
+  --success-bg: var(--ll-sheet);
+  --success-text: var(--ll-positive);
+  --error-bg: var(--ll-sheet);
+  --error-text: var(--ll-negative);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .modal-overlay,
+  .modal-panel {
+    animation: none;
+  }
+}
